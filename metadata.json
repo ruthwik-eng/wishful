@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Wishes",
+  "description": "A beautiful, premium, and fully responsive Happy Birthday Wishes web page featuring interactive candles, rich card styles, customized animations, music vibes, and a customizable memory section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
